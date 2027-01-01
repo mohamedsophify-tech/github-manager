@@ -2,6 +2,8 @@
 
 A powerful, all-in-one GitHub integration for Acode. Manage your Gists and Repositories directly from your favorite mobile editor with a native-feeling UI.
 
+New to Github Manager? Follow the [getting-started guide](docs/getting-started.md) to sign in, clone a repository, and push your first change.
+
 ## 🚀 Features
 
 ### 📦 Repository Management
@@ -33,6 +35,8 @@ To use this plugin, you need a **GitHub Personal Access Token (Classic)**:
 1. Go to [GitHub Token Settings](https://github.com/settings/tokens).
 2. Generate a new token with `repo` and `gist` scopes. (If you want to delete repos, check the `delete_repo` scope).
 3. Copy the token and paste it into the plugin's login prompt in the sidebar.
+
+For the **Login with GitHub** option, which scopes are needed, and how the plugin stores your token, see the [getting-started guide](docs/getting-started.md#sign-in-to-github).
 
 ## 📄 License
 
